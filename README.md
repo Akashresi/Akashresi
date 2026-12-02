@@ -1,128 +1,174 @@
+<!-- HEADER BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Akashresi&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20React%20Native%20%E2%80%A2%20AI-Powered%20Apps&descSize=20&descAlignY=60&animation=fadeIn" alt="Header"/>
+
 <div align="center">
 
-# Hi, I'm Akashresi 👋
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&height=40&lines=Turning+ideas+into+scalable+applications;Mobile+%E2%86%92+API+%E2%86%92+Database+%E2%86%92+Cloud;Hackathon+builder+with+Team+Tech+Monarchs;Open+to+internships+%26+collaborations" alt="Typing SVG" />
 
-### Full-Stack Developer · React Native Developer · CSE Student
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=I+build+real-world+apps+end+to+end;React+Native+%7C+TypeScript+%7C+FastAPI+%7C+Node.js;Mobile+%2B+API+%2B+Database+%2B+Deployment;Aiming+for+Full-Stack+%26+Cloud+Architecture" alt="Typing SVG" />
-
-<p>
-  <a href="https://github.com/Akashresi"><img src="https://img.shields.io/badge/GitHub-Akashresi-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Akashresi&style=for-the-badge&color=blue" alt="Profile Views"/>
-</p>
+<a href="https://github.com/Akashresi"><img src="https://img.shields.io/badge/GitHub-Akashresi-0d1117?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=Akashresi&style=flat-square&color=38bdf8&label=PROFILE+VIEWS"/>
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+## ⚡ Quick Intro
 
-I'm a Computer Science student who builds **complete products, not just screens**: the mobile UI, the REST API behind it, the database design, authentication, and the deployment.
+```js
+const akashresi = {
+  role: "Full-Stack Developer",
+  education: "Computer Science Engineering student",
+  team: "Tech Monarchs",
+  stack: ["React Native", "TypeScript", "FastAPI", "Node.js", "PostgreSQL", "MongoDB"],
+  currentlyLearning: ["Cloud architecture", "DevOps", "AI integration"],
+  goal: "Build scalable products that solve real problems",
+  openTo: ["Internships", "Hackathon teams", "Open-source collaboration"],
+};
+```
 
-I like problems with real users and real constraints: money tracking, learning apps, disaster response, and farmer procurement. I'm a member of **Team Tech Monarchs**, where we build hackathon projects under tight deadlines.
+I build **complete products**: the mobile interface, the REST API behind it, the database, authentication and deployment. I enjoy real-world problems like finance, learning, disaster response and agriculture.
 
-- 📱 Cross-platform apps with **React Native, Expo and TypeScript**
-- ⚡ Backend APIs with **FastAPI, Node.js and Express**
-- 🗄️ Data layers with **PostgreSQL, MongoDB and Firebase**
-- 🤖 Integrating **AI/ML** into practical applications
-- ☁️ Learning **cloud deployment, Docker and DevOps**
-- 🎯 Goal: grow into **full-stack and cloud architecture**
-
----
+<br/>
 
 ## 🧰 Tech Stack
 
-| Area | Technologies |
-|---|---|
-| **Languages** | Java · Python · JavaScript · TypeScript |
-| **Mobile & Frontend** | React Native · Expo · React · HTML · CSS |
-| **Backend & APIs** | FastAPI · Node.js · Express · REST · WebSockets |
-| **Databases** | PostgreSQL · MongoDB · Firebase |
-| **Cloud & Tools** | Git · GitHub · Docker · Vercel · Render · Postman · VS Code |
+<div align="center">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,react,expo,nodejs,express,fastapi,postgres,mongodb,firebase,docker,git,github,vercel,postman,vscode" alt="Tech icons"/>
-</p>
+| | |
+|:---|:---|
+| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| **Mobile & Web** | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
+| **Cloud & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
 
----
+</div>
+
+<br/>
 
 ## 🚀 Featured Projects
 
-### 🌾 KisanFlow AI — Smart India Hackathon 2026
-AI-powered farmer procurement and queue management platform: **Predict → Allocate → Notify → Procure → Pay**.
-Smart slot booking, QR tokens, real-time queues, a government dashboard, multilingual and offline-first design.
-`React Native` `React` `TypeScript` `NestJS` `FastAPI` `PostgreSQL` `Redis` `Socket.IO`
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-### 🌍 CrisisLens — Innovators Conclave 2026
-Disaster triage system that fuses computer-vision, NLP and GIS models into a priority engine. Edge-first, on-device triage with offline sync, a command dashboard, and a multilingual 1-tap Citizen SOS app.
-`Python` `MobileNet` `DistilBERT` `React Native` `Web Dashboard`
+### 🌾 KisanFlow AI
+**Smart India Hackathon 2026**
+
+AI-powered farmer procurement and queue management: *Predict → Allocate → Notify → Procure → Pay*. Slot booking, QR tokens, real-time queues and a government dashboard, designed multilingual and offline-first.
+
+`React Native` `React` `TypeScript` `NestJS` `FastAPI` `PostgreSQL` `Redis`
+
+    </td>
+    <td width="50%" valign="top">
+
+### 🌍 CrisisLens
+**Innovators Conclave 2026**
+
+Disaster triage that fuses computer-vision, NLP and GIS models into one priority engine. Edge-first on-device inference, offline sync, a command dashboard and a 1-tap multilingual Citizen SOS app.
+
+`Python` `MobileNet` `DistilBERT` `React Native`
+
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
 ### 💰 Smart Expense Tracker
-Mobile finance app to track expenses, monitor balances, set savings goals and view spending analytics.
+Mobile finance app for tracking expenses, balances, savings goals and spending analytics.
+
 `React Native` `Expo` `TypeScript` `FastAPI` `PostgreSQL`
-[🔗 Repository](https://github.com/Akashresi/finance-tracker-app)
+
+[**View repository →**](https://github.com/Akashresi/finance-tracker-app)
+
+    </td>
+    <td width="50%" valign="top">
 
 ### 🧠 CogniLearn
 Interactive mobile learning app with a full-stack architecture.
-`React Native` `Expo` `FastAPI` `MongoDB`
-[🔗 Repository](https://github.com/Akashresi/CogniLearn)
 
-### 🧪 Skill Assessment / Quiz Platform
+`React Native` `Expo` `FastAPI` `MongoDB`
+
+[**View repository →**](https://github.com/Akashresi/CogniLearn)
+
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🧪 Skill Assessment Platform
 Full-stack platform to create and manage technical quizzes and skill evaluations.
+
 `React` `Node.js` `Express` `Sequelize` `PostgreSQL`
-[🔗 Repository](https://github.com/Akashresi/lab)
+
+[**View repository →**](https://github.com/Akashresi/lab)
+
+    </td>
+    <td width="50%" valign="top">
 
 ### 🏠 Smart Home
 Smart-home concepts and connected digital experiences.
-[🔗 Repository](https://github.com/Akashresi/Smart-Home)
 
----
+[**View repository →**](https://github.com/Akashresi/Smart-Home)
+
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 🏗️ How I Build
+
+```mermaid
+flowchart LR
+    A[Understand the problem] --> B[Design the experience]
+    B --> C[Build API and database]
+    C --> D[Ship the mobile / web app]
+    D --> E[Test and deploy]
+    E --> F[Improve continuously]
+    F -.-> A
+```
+
+<br/>
 
 ## 🎯 Currently Focused On
 
-- 📱 React Native and cross-platform development
-- ⚡ FastAPI and REST API architecture
-- 🔐 Authentication and secure APIs
-- 🤖 AI-powered applications
-- ☁️ Cloud deployment and DevOps
-- 🏗️ Scalable, clean full-stack architecture
+| 📱 Mobile | ⚡ Backend | 🤖 AI | ☁️ Cloud |
+|:---:|:---:|:---:|:---:|
+| React Native, Expo | FastAPI, REST, Auth | AI-powered apps | Deployment, Docker, DevOps |
 
----
+<br/>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Akashresi&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight" alt="GitHub Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashresi&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Top Languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Akashresi&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=radical" alt="GitHub Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashresi&layout=compact&hide_border=true&langs_count=8&theme=radical" alt="Top Languages"/>
 
-<img src="https://streak-stats.demolab.com?user=Akashresi&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=Akashresi&theme=radical&hide_border=true" alt="GitHub Streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akashresi&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akashresi&theme=react-dark&hide_border=true&area=true" alt="Activity Graph"/>
 
 </div>
 
----
-
-## 💡 How I Build
-
-> **Build with purpose. Learn continuously. Solve real problems.**
-
-Understand the problem first, design a simple experience, build reliable systems, test thoroughly, then keep improving.
-
----
+<br/>
 
 ## 🤝 Let's Connect
 
-I'm open to internships, collaborations and hackathon teams. If you're building something meaningful, let's talk.
+> I'm open to **internships, collaborations and hackathon teams**. If you're building something meaningful, I'd love to hear about it.
 
 <div align="center">
 
-<a href="https://github.com/Akashresi"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-⭐ Thanks for visiting. Let's build something meaningful. 🚀
+*Build with purpose. Learn continuously. Solve real problems.* 🚀
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer"/>

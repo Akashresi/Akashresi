@@ -18,29 +18,60 @@
 
 ## ⚡ Quick Intro
 
-```ts
-const akashresi = {
-  name: "Akashresi",
-  role: "Full-Stack Developer",
-  education: "B.E. Computer Science student",
-  team: "Tech Monarchs",
+<div align="center">
 
-  builds: ["Mobile apps", "REST APIs", "AI-powered tools"],
-  mainStack: ["React Native", "TypeScript", "FastAPI", "Node.js", "PostgreSQL", "MongoDB"],
+### I don't just build screens. I take products **from idea to deployment.**
 
-  hackathons: ["Smart India Hackathon 2026", "Innovators Conclave 2026"],
-  learningNow: ["Cloud architecture", "DevOps", "AI integration"],
+The mobile interface, the API behind it, the database, authentication and hosting, applied to real problems in **finance, education, disaster response and agriculture.**
 
-  careerGoal: "Full-stack & cloud architect",
-  lookingFor: ["Internships", "Hackathon teams", "Open-source collaboration"],
+</div>
 
-  motto: "Build with purpose. Learn continuously. Solve real problems.",
-};
-```
+<br/>
 
-I don't just build screens. I take a product **from idea to deployment**: the mobile interface, the API behind it, the database, authentication and hosting.
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <h3>🎓</h3>
+      <b>Education</b><br/>
+      <sub>B.E. Computer Science<br/>student</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <h3>👥</h3>
+      <b>Team</b><br/>
+      <sub>Tech Monarchs<br/>hackathon builders</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <h3>🏆</h3>
+      <b>Hackathons</b><br/>
+      <sub>Smart India Hackathon 2026<br/>Innovators Conclave 2026</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <h3>🎯</h3>
+      <b>Career Goal</b><br/>
+      <sub>Full-stack &amp; cloud<br/>architect</sub>
+    </td>
+  </tr>
+</table>
 
-My projects tackle real problems in **finance, education, disaster response and agriculture**, and I'm aiming to grow into a full-stack and cloud architect.
+<br/>
+
+<div align="center">
+
+**🌱 Learning now**
+
+![Cloud](https://img.shields.io/badge/Cloud_Architecture-0ea5e9?style=for-the-badge)
+![DevOps](https://img.shields.io/badge/DevOps-8b5cf6?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI_Integration-ec4899?style=for-the-badge)
+
+**🤝 Open to**
+
+![Internships](https://img.shields.io/badge/Internships-22c55e?style=for-the-badge)
+![Hackathons](https://img.shields.io/badge/Hackathon_Teams-f59e0b?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/Open_Source-14b8a6?style=for-the-badge)
+
+</div>
+
+> 💬 *"Build with purpose. Learn continuously. Solve real problems."*
 
 <br/>
 

@@ -1,233 +1,128 @@
 <div align="center">
 
-👋 Hi, I'm Akashresi
+# Hi, I'm Akashresi 👋
 
-Full-Stack Developer • React Native Developer • CSE Student
+### Full-Stack Developer · React Native Developer · CSE Student
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+real-world+digital+solutions;React+Native+%7C+TypeScript+%7C+FastAPI;Exploring+AI%2C+Cloud+%26+Modern+Web+Technologies;Turning+ideas+into+scalable+applications" alt="Typing SVG" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=I+build+real-world+apps+end+to+end;React+Native+%7C+TypeScript+%7C+FastAPI+%7C+Node.js;Mobile+%2B+API+%2B+Database+%2B+Deployment;Aiming+for+Full-Stack+%26+Cloud+Architecture" alt="Typing SVG" />
 
 <p>
-  <a href="https://github.com/Akashresi">
-    <img src="https://img.shields.io/badge/GitHub-Akashresi-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  <a href="https://github.com/Akashresi"><img src="https://img.shields.io/badge/GitHub-Akashresi-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=Akashresi&style=for-the-badge&color=blue" alt="Profile Views"/>
 </p>
 
 </div>
 
-👨‍💻 About Me
+---
 
-I'm a Computer Science Engineering student and full-stack developer passionate about building practical, user-focused software.
+## 👨‍💻 About Me
 
-I enjoy working across the complete development lifecycle — from designing intuitive mobile interfaces and REST APIs to database architecture, authentication, deployment, and production troubleshooting.
+I'm a Computer Science student who builds **complete products, not just screens**: the mobile UI, the REST API behind it, the database design, authentication, and the deployment.
 
-🎓 Computer Science & Engineering student
+I like problems with real users and real constraints: money tracking, learning apps, disaster response, and farmer procurement. I'm a member of **Team Tech Monarchs**, where we build hackathon projects under tight deadlines.
 
-📱 Building cross-platform applications with React Native & Expo
+- 📱 Cross-platform apps with **React Native, Expo and TypeScript**
+- ⚡ Backend APIs with **FastAPI, Node.js and Express**
+- 🗄️ Data layers with **PostgreSQL, MongoDB and Firebase**
+- 🤖 Integrating **AI/ML** into practical applications
+- ☁️ Learning **cloud deployment, Docker and DevOps**
+- 🎯 Goal: grow into **full-stack and cloud architecture**
 
-⚡ Developing APIs with FastAPI, Node.js & Express
+---
 
-🗄️ Working with PostgreSQL & MongoDB
+## 🧰 Tech Stack
 
-🤖 Exploring AI/ML integration and intelligent applications
-
-☁️ Learning modern cloud deployment and DevOps practices
-
-🧩 Interested in scalable systems, clean architecture, and real-world problem solving
-
-🚀 Always learning, building, testing, and improving
-
-🧰 Tech Stack
-
-Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript" alt="Languages"/>
-</p>
-
-Frontend & Mobile
+| Area | Technologies |
+|---|---|
+| **Languages** | Java · Python · JavaScript · TypeScript |
+| **Mobile & Frontend** | React Native · Expo · React · HTML · CSS |
+| **Backend & APIs** | FastAPI · Node.js · Express · REST · WebSockets |
+| **Databases** | PostgreSQL · MongoDB · Firebase |
+| **Cloud & Tools** | Git · GitHub · Docker · Vercel · Render · Postman · VS Code |
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,reactnative,expo,html,css" alt="Frontend and Mobile"/>
+  <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,react,expo,nodejs,express,fastapi,postgres,mongodb,firebase,docker,git,github,vercel,postman,vscode" alt="Tech icons"/>
 </p>
 
-Backend & APIs
+---
 
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" alt="Backend"/>
-</p>
+## 🚀 Featured Projects
 
-Databases
+### 🌾 KisanFlow AI — Smart India Hackathon 2026
+AI-powered farmer procurement and queue management platform: **Predict → Allocate → Notify → Procure → Pay**.
+Smart slot booking, QR tokens, real-time queues, a government dashboard, multilingual and offline-first design.
+`React Native` `React` `TypeScript` `NestJS` `FastAPI` `PostgreSQL` `Redis` `Socket.IO`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb" alt="Databases"/>
-</p>
+### 🌍 CrisisLens — Innovators Conclave 2026
+Disaster triage system that fuses computer-vision, NLP and GIS models into a priority engine. Edge-first, on-device triage with offline sync, a command dashboard, and a multilingual 1-tap Citizen SOS app.
+`Python` `MobileNet` `DistilBERT` `React Native` `Web Dashboard`
 
-Tools, Cloud & Development
+### 💰 Smart Expense Tracker
+Mobile finance app to track expenses, monitor balances, set savings goals and view spending analytics.
+`React Native` `Expo` `TypeScript` `FastAPI` `PostgreSQL`
+[🔗 Repository](https://github.com/Akashresi/finance-tracker-app)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,render" alt="Tools and Cloud"/>
-</p>
+### 🧠 CogniLearn
+Interactive mobile learning app with a full-stack architecture.
+`React Native` `Expo` `FastAPI` `MongoDB`
+[🔗 Repository](https://github.com/Akashresi/CogniLearn)
 
-🚀 Featured Projects
+### 🧪 Skill Assessment / Quiz Platform
+Full-stack platform to create and manage technical quizzes and skill evaluations.
+`React` `Node.js` `Express` `Sequelize` `PostgreSQL`
+[🔗 Repository](https://github.com/Akashresi/lab)
 
-💰 Smart Expense Tracker
+### 🏠 Smart Home
+Smart-home concepts and connected digital experiences.
+[🔗 Repository](https://github.com/Akashresi/Smart-Home)
 
-React Native • Expo • TypeScript • FastAPI • PostgreSQL
+---
 
-A mobile finance management application designed to help users track expenses, monitor spending, manage balances, and work toward savings goals.
+## 🎯 Currently Focused On
 
-Highlights
+- 📱 React Native and cross-platform development
+- ⚡ FastAPI and REST API architecture
+- 🔐 Authentication and secure APIs
+- 🤖 AI-powered applications
+- ☁️ Cloud deployment and DevOps
+- 🏗️ Scalable, clean full-stack architecture
 
-Expense and category management
+---
 
-Spending and balance tracking
-
-Analytics and visual insights
-
-Savings goals
-
-Authentication and REST API integration
-
-Mobile-first experience
-
-🔗 Repository: https://github.com/Akashresi/finance-tracker-app
-
-🧠 CogniLearn
-
-React Native • Expo • FastAPI • MongoDB
-
-An interactive learning application focused on creating a modern mobile learning experience with a full-stack architecture.
-
-🔗 Repository: https://github.com/Akashresi/CogniLearn
-
-🏠 Smart Home
-
-A technology project focused on smart-home concepts and connected digital experiences.
-
-🔗 Repository: https://github.com/Akashresi/Smart-Home
-
-🧪 Skill Assessment / Quiz Platform
-
-React • Node.js • Express • Sequelize • PostgreSQL
-
-A full-stack assessment platform designed for creating and managing technical quizzes and skill evaluations.
-
-🔗 Repository: https://github.com/Akashresi/lab
-
-🎯 What I'm Currently Focused On
-
-📱 React Native & Cross-Platform Development
-⚡ FastAPI & REST API Architecture
-🗄️ PostgreSQL & MongoDB
-🤖 AI-powered Applications
-☁️ Cloud Deployment & DevOps
-🔐 Authentication & Secure APIs
-🏗️ Scalable Full-Stack Architecture
-
-📊 GitHub Statistics
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Akashresi&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight" alt="Akashresi GitHub Stats"/>
-
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Akashresi&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight" alt="GitHub Stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashresi&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Top Languages"/>
-
-</div>
-
-<div align="center">
 
 <img src="https://streak-stats.demolab.com?user=Akashresi&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-</div>
-
-📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akashresi&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akashresi&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/>
 
 </div>
 
-🐍 Contribution Snake
+---
+
+## 💡 How I Build
+
+> **Build with purpose. Learn continuously. Solve real problems.**
+
+Understand the problem first, design a simple experience, build reliable systems, test thoroughly, then keep improving.
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to internships, collaborations and hackathon teams. If you're building something meaningful, let's talk.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Akashresi/Akashresi/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+<a href="https://github.com/Akashresi"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
-</div>
-
-If the snake image does not appear, configure the GitHub Actions workflow in this profile repository to generate the output SVG.
-
-🏆 Developer Highlights
-
-<div align="center">
-
-Focus
-
-Technologies
-
-📱 Mobile
-
-React Native, Expo, TypeScript
-
-🌐 Frontend
-
-React, JavaScript, TypeScript
-
-⚙️ Backend
-
-FastAPI, Node.js, Express
-
-🗄️ Database
-
-PostgreSQL, MongoDB
-
-🔌 API
-
-REST, Postman
-
-☁️ Deployment
-
-Render, Vercel, Docker
-
-🛠️ Workflow
-
-Git, GitHub, VS Code
-
-</div>
-
-💡 My Development Philosophy
-
-Build with purpose. Learn continuously. Solve real problems.
-
-I believe good software is not only about writing code — it is about understanding the problem, designing a simple experience, building reliable systems, testing thoroughly, and continuously improving the product.
-
-🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/Akashresi">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-⭐ Thanks for visiting my profile!
-
-Let's build something meaningful. 🚀
+⭐ Thanks for visiting. Let's build something meaningful. 🚀
 
 </div>

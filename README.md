@@ -18,19 +18,29 @@
 
 ## ⚡ Quick Intro
 
-```js
+```ts
 const akashresi = {
+  name: "Akashresi",
   role: "Full-Stack Developer",
-  education: "Computer Science Engineering student",
+  education: "B.E. Computer Science student",
   team: "Tech Monarchs",
-  stack: ["React Native", "TypeScript", "FastAPI", "Node.js", "PostgreSQL", "MongoDB"],
-  currentlyLearning: ["Cloud architecture", "DevOps", "AI integration"],
-  goal: "Build scalable products that solve real problems",
-  openTo: ["Internships", "Hackathon teams", "Open-source collaboration"],
+
+  builds: ["Mobile apps", "REST APIs", "AI-powered tools"],
+  mainStack: ["React Native", "TypeScript", "FastAPI", "Node.js", "PostgreSQL", "MongoDB"],
+
+  hackathons: ["Smart India Hackathon 2026", "Innovators Conclave 2026"],
+  learningNow: ["Cloud architecture", "DevOps", "AI integration"],
+
+  careerGoal: "Full-stack & cloud architect",
+  lookingFor: ["Internships", "Hackathon teams", "Open-source collaboration"],
+
+  motto: "Build with purpose. Learn continuously. Solve real problems.",
 };
 ```
 
-I build **complete products**: the mobile interface, the REST API behind it, the database, authentication and deployment. I enjoy real-world problems like finance, learning, disaster response and agriculture.
+I don't just build screens. I take a product **from idea to deployment**: the mobile interface, the API behind it, the database, authentication and hosting.
+
+My projects tackle real problems in **finance, education, disaster response and agriculture**, and I'm aiming to grow into a full-stack and cloud architect.
 
 <br/>
 
@@ -140,21 +150,6 @@ flowchart LR
 | 📱 Mobile | ⚡ Backend | 🤖 AI | ☁️ Cloud |
 |:---:|:---:|:---:|:---:|
 | React Native, Expo | FastAPI, REST, Auth | AI-powered apps | Deployment, Docker, DevOps |
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Akashresi&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=radical" alt="GitHub Stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashresi&layout=compact&hide_border=true&langs_count=8&theme=radical" alt="Top Languages"/>
-
-<img src="https://streak-stats.demolab.com?user=Akashresi&theme=radical&hide_border=true" alt="GitHub Streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akashresi&theme=react-dark&hide_border=true&area=true" alt="Activity Graph"/>
-
-</div>
 
 <br/>
 
